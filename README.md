@@ -16,21 +16,6 @@
                         |  INFORMATION WANTS     |
                         |  TO BE FREE            |
                         +========================+
-
-
-$ margulan@integrity ~ % cat /proc/self/status
-Security engineer. Kernel hacker. Reads `kmalloc` slabs for fun and writes eBPF probes before breakfast.
-
-+--------------------------------------------------------------+
-|  SYSTEM PROFILE                                              |
-+--------------------------------------------------------------+
-|  User     : Margulan Moldabekov                              |
-|  Affil    : Integrity Security                               |
-|  Location : KZ / CH / SE                                     |
-|  Uptime   : since 2011-03-14T19:51:56Z                       |
-|  PID 1    : security research                                |
-|  Ring     : 0                                                |
-+--------------------------------------------------------------+
 ```
 ### `dmesg | grep CURRENT_OPS`
 
@@ -38,21 +23,12 @@ Security engineer. Kernel hacker. Reads `kmalloc` slabs for fun and writes eBPF 
 [0.000000] kernel: booting interests subsystem...
 [0.000001] ebpf: tracing all the things – bpf-ids, ebpfdbg, eBPF-app-analyzer
 [0.000002] exploit: CVE hunting, kernel fuzzing (syzkaller/KASAN/KMSAN), PoC || GTFO
-[0.000003] rootkit: Diamorphine, ringreaper – know thy enemy
+[0.000003] rootkit: Dia, ringreaper – know thy enemy
 [0.000004] offensive: EQGRP, PayloadsAllTheThings, nuclei, fscan
 [0.000005] defensive: runtime security, observability at L0
 [0.000006] systems: Go, Rust, C – if it compiles to ELF, I speak it
 [0.000007] ai_sec: LLM-augmented red/blue teaming, autonomous pentest agents
 ```
-### `cat /proc/interests`
-
-```
-[sec] clarion        – eBPF-native runtime security platform
-[sec] cyberbattle    – AI red/blue team training arena
-[sec] kernel-fuzz    – upstream bug hunting & exploit development
-[dev] pcsync         – cross-platform file synchronization (Go)
-```
-
 ### `cat /etc/philosophy`
 
 ```
@@ -64,12 +40,4 @@ Security engineer. Kernel hacker. Reads `kmalloc` slabs for fun and writes eBPF 
 // You can create art and beauty on a computer.
 // Computers can change your life for the better.
 //
-
-```
-### `ss -pntu | grep -e (LISTEN|ESTAB|CLOSE-WAIT)`
-
-```
-ESTAB      github.com/moldabekov          – you are here
-ESTAB      integritysec.io                – the day job
-CLOSE-WAIT /dev/urandom                   – social media presence
 ```
